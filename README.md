@@ -45,12 +45,12 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-ten-rust-42.vercel.app//api?username=asifaltaf1987&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats-ten-rust-42.vercel.app//api/top-langs/?username=asifaltaf1987&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats-ten-rust-42.vercel.app/api?username=asifaltaf1987&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-ten-rust-42.vercel.app/api/top-langs/?username=asifaltaf1987&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://api-gvq4r333r-asif-altafs-projects-a5aeda57.vercel.app/?user=asifaltaf1987&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://api-gilt-phi-79.vercel.app/?user=asifaltaf1987&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ### 🐍 Contribution snake
