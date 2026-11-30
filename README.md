@@ -50,7 +50,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=asifaltaf1987&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://api-gvq4r333r-asif-altafs-projects-a5aeda57.vercel.app/?user=asifaltaf1987&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ### 🐍 Contribution snake
